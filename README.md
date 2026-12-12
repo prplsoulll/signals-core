@@ -55,12 +55,12 @@
 
 ## Связанные репозитории
 Библиотека используется приложением из репозитория
-https://github.com/blzxc/signals-generator-app
+https://github.com/prplsoulll/signals-generator-app.git
 
 Оба репозитория клонируются в один родительский каталог, рядом друг с другом, под своими именами:
 
 ```
-C:\talanov\
+C:\My\
 ├── signals-core\
 └── signals-generator-app\
 ```
